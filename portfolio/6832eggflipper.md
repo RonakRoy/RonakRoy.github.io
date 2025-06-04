@@ -9,7 +9,7 @@ For my final project in Underactuated Robotics, I developed a controller that co
 <br>
 
 
-{% include youtubevideo.html urltail='5q0AKuCNVR0'%}
+{% include youtubevideo.html urltail='4BP3Jfegqkg'%}
 <div class="caption">A video summary of my project's motivation, problem formulation, and solution techniques.</div>
 
 <br>

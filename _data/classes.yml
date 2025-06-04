@@ -1,5 +1,12 @@
 - degree: Master's (S.M)
   terms:
+    - term: Spring 2025
+      classes:
+        - number: 2.131
+          name: Advanced Instrumentation and Measurement
+          dept: MechE
+          type: Graduate
+          description: Provides training in advanced instrumentation and measurement techniques. Topics include system level design, fabrication and evaluation with emphasis on systems involving concepts and technology from mechanics, optics, electronics, chemistry and biology. Simulation, modeling and design software. Use of a wide range of instruments/techniques (e.g., scanning electron microscope, dynamic signal/system analyzer, impedance analyzer, laser interferometer) and fabrication/machining methods (e.g., laser micro-machining, 3D printing, computer controlled turning, and machining centers). Theory and practice of both linear and nonlinear system identification techniques. Lab sessions include instruction and group project work.
     - term: Fall 2024
       classes:
         - number: 2.77

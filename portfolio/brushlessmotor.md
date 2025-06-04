@@ -20,7 +20,7 @@ My motor design consisted of four components:
 <br>
 
 
-{% include youtubevideo.html urltail='Bt2ri2_LXuo'%}
+{% include youtubevideo.html urltail='oh-Ceun_8Hg'%}
 <div class="caption">A video of my assembled motor running!</div>
 
 <br>

@@ -13,7 +13,7 @@ The term project in Intro to Robotics was to modify a mobile robot to scoop and 
 
 <br>
 
-{% include youtubevideo.html urltail='vppEM0betfU'%}
+{% include youtubevideo.html urltail='8z8tDzLB1BE'%}
 <div class="caption">A video of our robot autonomously completing the scooping, navigating, and depositing challenge for the term project competition.</div>
 
 <br>

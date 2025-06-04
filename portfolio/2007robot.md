@@ -13,7 +13,7 @@ Every year, each student of 2.007: Design and Manufacturing I designs and fabric
 
 <br>
 
-{% include youtubevideo.html urltail='n6PdcICNncc'%}
+{% include youtubevideo.html urltail='gldhN8f1A1o'%}
 <div class="caption">A video of my robot playing the game that I submitted for the pre-competition "ladder", which was the second-highest ladder score submitted.</div>
 
 <br>
