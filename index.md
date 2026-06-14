@@ -1,20 +1,20 @@
 ---
 layout: splashpage
 title: Hello!
-description: I'm Ronak, and I'm a Master's student in Mechanical Engineering at MIT under Prof. Sangbae Kim in the Biomimetic Robotics Lab. I graduated from MIT with a Bachelor of Science, double majoring in Mechanical Engineering and Electrical Engineering. Here, you can check out what classes I've taken, internships I've completed, research I've contributed to, projects I've made, and teams I've been a part of.
+description: I'm Ronak, a Research Engineer working on Robotics Hardware at Meta. At MIT, I received my Master's of Science in Mechanical Engineering under Prof. Sangbae Kim in the Biomimetic Robotics Lab, and my Bachelor's of Science with a double major in Mechanical Engineering and Electrical Engineering. Here, you can learn about my work/research experience, projects, coursework, and engineering teams.
 ---
 
 {% include card.html
     title="Education"
     page_url="/education/"
     image_path="/assets/images/mit.jpg"
-    description="My education serves as the foundation of my engineering ability. As a student at MIT, I've had the privilege to take fascinating classes not only in Mechanical and Electrical Engineering, but also in the humanities, arts, and social sciences." %}
+    description="My education serves as the foundation of my engineering ability. As a student at MIT, I had the privilege to take fascinating classes not only in Mechanical and Electrical Engineering, but also in the humanities, arts, and social sciences." %}
 
 {% include card.html
     title="Experience"
     page_url="/experience/"
     image_path="/assets/images/experience.jpg"
-    description="Through internships at Apple and Tesla and in research at MIT, I have been able to extend and apply my knowledge of mechanical design, prototyping, manufacturing, instrumentation, control system development, electronics layout, and programming." %}
+    description="In my work at Meta, Apple, Tesla, and at MIT, I have been able to extend and apply my knowledge of mechanical design, prototyping, manufacturing, instrumentation, control system development, electronics layout, and programming." %}
 
 {% include card.html
     title="Portfolio"

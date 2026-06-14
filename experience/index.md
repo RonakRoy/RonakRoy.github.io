@@ -11,10 +11,18 @@ filter_selected: all
 ---
 
 {% include card.html
+	title="Robotics Hardware Research Engineer"
+	image_path="/assets/images/experience/meta.png"
+	subheader="Meta | Aug 2025 - now"
+	description="Building robots!"
+	tags="all industry"
+%}
+
+{% include card.html
 	title="Graduate Research"
 	image_path="/assets/images/experience/biomimetic.png"
-	subheader="MIT Biomimetic Robotics Laboratory | Sep 2023 - Now"
-	description="I am conducting my graduate research as a part of Prof. Sangbae Kim's Biomimetic Robotics Laboratory at MIT."
+	subheader="MIT Biomimetic Robotics Laboratory | Sep 2023 - May 2025"
+	description="I conducted my graduate research as a part of Prof. Sangbae Kim's Biomimetic Robotics Laboratory at MIT."
 	tags="all research"
 %}
 
