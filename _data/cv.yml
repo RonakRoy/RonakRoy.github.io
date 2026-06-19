@@ -1,0 +1,628 @@
+- name: education
+  schools:
+    - name: Massachusetts Institute of Technology (MIT)
+      location: Cambridge, MA
+      focuses:
+        - Precision Machine Design
+        - Robotics
+        - Instrumentation
+        - Linear Control Theory
+        - Numerical Computation
+      degrees:
+        - title: Master of Science
+          byline: in Mechanical Engineering
+          end: June 2025
+          gpa: 5.0/5.0
+          terms:
+            - term: Spring 2025
+              classes:
+                - number: 2.131
+                  name: Advanced Instrumentation and Measurement
+                  dept: MechE
+                  type: Graduate
+                  description: Provides training in advanced instrumentation and measurement techniques. Topics include system level design, fabrication and evaluation with emphasis on systems involving concepts and technology from mechanics, optics, electronics, chemistry and biology. Simulation, modeling and design software. Use of a wide range of instruments/techniques (e.g., scanning electron microscope, dynamic signal/system analyzer, impedance analyzer, laser interferometer) and fabrication/machining methods (e.g., laser micro-machining, 3D printing, computer controlled turning, and machining centers). Theory and practice of both linear and nonlinear system identification techniques. Lab sessions include instruction and group project work.
+            - term: Fall 2024
+              classes:
+                - number: 2.77
+                  name: Precision Product Design
+                  dept: MechE
+                  type: Graduate
+                  description: Examines design, selection, and combination of machine elements to produce a robust precision system. Introduces process, philosophy and physics-based principles of design to improve/enable renewable power generation, energy efficiency, and manufacturing productivity. Topics include linkages, power transmission, screws and gears, actuators, structures, joints, bearings, error apportionment, and error budgeting. Considers each topic with respect to its physics of operation, mechanics (strength, deformation, thermal effects) and accuracy, repeatability, and resolution. Includes guest lectures from practicing industry and academic leaders. Students design, build, and test a small benchtop precision machine, such as a heliostat for positioning solar PV panels or a two or three axis machine. Prior to each lecture, students review the pre-recorded detailed topic materials and then converge on what parts of the topic they want covered in extra depth in lecture. Students are assessed on their preparation for and participation in class sessions.
+                - number: 3.371
+                  name: Structural Materials
+                  dept: MatSci
+                  type: Graduate
+                  description: Examines theoretical and practical aspects of structural materials by discussing mechanical properties of materials and manufacturing processes used to convert raw materials into high performance and reliable components for particular applications. Discusses specific types of steel, aluminum, titanium, ceramics, cement, polymer,s and composites in context of commercially available product designations and specifications. Examines manufacturing processes used for exemplar products of each type of material, such as heat treatments, sintering, and injection molding, among others. Considers established methods of metallurgical failure analysis and fractography through product failure case studies in order to prepare students to determine root causes of component failures in the real world.
+            - term: Spring 2024
+              classes:
+                - number: 2.152
+                  name: Nonlinear Control
+                  dept: MechE
+                  type: Graduate
+                  description: Introduction to nonlinear control and estimation in physical and biological systems. Nonlinear stability theory, Lyapunov analysis, Barbalat's lemma. Feedback linearization, differential flatness, internal dynamics. Sliding surfaces. Adaptive nonlinear control and estimation. Multiresolution bases, nonlinear system identification. Contraction analysis, differential stability theory. Nonlinear observers. Asynchronous distributed computation and learning. Concurrent synchronization, polyrhythms. Monotone nonlinear systems. Emphasizes application to physical systems (robots, aircraft, spacecraft, underwater vehicles, reaction-diffusion processes, machine vision, oscillators, internet), machine learning, computational neuroscience, and systems biology. Includes term projects.
+                - number: 18.385
+                  name: Nonlinear Dynamics and Chaos
+                  dept: Math
+                  type: Graduate
+                  description: Introduction to the theory of nonlinear dynamical systems with applications from science and engineering. Local and global existence of solutions, dependence on initial data and parameters. Elementary bifurcations, normal forms. Phase plane, limit cycles, relaxation oscillations, Poincare-Bendixson theory. Floquet theory. Poincare maps. Averaging. Near-equilibrium dynamics. Synchronization. Introduction to chaos. Universality. Strange attractors. Lorenz and Rossler systems. Hamiltonian dynamics and KAM theory. Uses MATLAB computing environment.
+            - term: Fall 2023
+              classes:
+                - number: 2.737
+                  name: Mechatronics
+                  dept: MechE
+                  type: Graduate
+                  description: Introduction to designing mechatronic systems, which require integration of the mechanical and electrical engineering disciplines within a unified framework. Significant laboratory-based design experiences form subject's core. Final project. Topics include low-level interfacing of software with hardware; use of high-level graphical programming tools to implement real-time computation tasks; digital logic; analog interfacing and power amplifiers; measurement and sensing; electromagnetic and optical transducers; control of mechatronic systems.
+        - title: Bachelor of Science
+          byline: with double major in Mechanical Engineering and Electrical Engineering
+          end: June 2023
+          gpa: 5.0/5.0
+          terms:
+            - term: Spring 2023
+              classes:
+                - number: 2.14
+                  name: Analysis and Design of Feedback Control Systems
+                  dept: MechE
+                  type: Advanced Elective
+                  description: Develops the fundamentals of feedback control using linear transfer function system models. Analysis in time and frequency domains. Design in the s-plane (root locus) and in the frequency domain (loop shaping). Describing functions for stability of certain non-linear systems. Extension to state variable systems and multivariable control with observers. Discrete and digital hybrid systems and use of z-plane design. Extended design case studies and capstone group projects. Students taking graduate version complete additional assignments.
+                - number: 2.S994II
+                  name: Senior Pappalardo Apprenticeship
+                  dept: MechE
+                  type: Advanced Elective
+                  description: The Pappalardo Apprentice series is designed to further develop fabrication skills, and provide mentor training and opportunities for peer-to-peer mentoring. The objective is to push the boundaries of the lab experience, further developing students' skills and the workspace as one of the safest, most productive, positive, and creative labs on campus. The program has two primary areas of emphasis.<br><i>1. Peer mentoring.</i> Apprentices are undergraduate lab assistants for 2.007, required signing-on to a regularly scheduled 2.007 lab section and an additional three-hour lab block to assist 2.007 students with fabrication, including machining, hand-tool use, materials and supplies assistance, brainstorming, and general peer-to-peer support.<br><i>2. Project work.</i> Apprentices will participate in a series of seminars and clinics to refresh and further their fabrication knowledge and hands-on skills, including mill and lathe use, CAD/CAM, patternmaking, and casting. Weekly seminars and practicum cover a variety of topics such as shop best practices, machine setup, chip formation, fixturing, material selection, and physical metallurgy. Senior apprentices will spend the first half of term focused on iron, with each student casting, machining, and scraping their own camelback straightedge. The second half of term  focuses on copper alloys, with Senior apprentices continuing fabrication of a replica of an 1899 anchor windlass from the Herreshoff Manufacturing Company, used on the famous New York 70 class sloops.
+                - number: "6.3000"
+                  name: Signal Processing
+                  dept: EECS
+                  type: Header
+                  description: Fundamentals of signal processing, focusing on the use of Fourier methods to analyze and process signals such as sounds and images. Topics include Fourier series, Fourier transforms, the Discrete Fourier Transform, sampling, convolution, deconvolution, filtering, noise reduction, and compression. Applications draw broadly from areas of contemporary interest with emphasis on both analysis and design.
+                - number: 6.UAR
+                  name: Seminar in Undergraduate Advanced Research
+                  units: 6
+                  dept: EECS
+                  type: Communication
+                  description: Instruction in effective undergraduate research, including choosing and developing a research topic, surveying previous work and publications, research topics in EECS and the School of Engineering, industry best practices, design for robustness, technical presentation, authorship and collaboration, and ethics. Students engage in extensive written and oral communication exercises, in the context of an approved advanced research project.
+
+
+            - term: Fall 2022
+              classes:
+                - number: 2.009
+                  name: The Product Engineering Process
+                  units: 15
+                  dept: MechE
+                  type: Core
+                  description: Students develop an understanding of product development phases and experience working in teams to design and construct high-quality product prototypes. Design process learned is placed into a broader development context. Primary goals are to improve ability to reason about design alternatives and apply modeling techniques appropriate for different development phases; understand how to gather and process customer information and transform it into engineering specifications; and use teamwork to resolve the challenges in designing and building a substantive product prototype. Instruction and practice in oral communication provided.
+                - number: 2.74
+                  name: Bio-inspired Robotics
+                  dept: MechE
+                  type: Advanced Elective
+                  description: "Interdisciplinary approach to bio-inspired design, with emphasis on principle extraction applicable to various robotics research fields, such as robotics, prosthetics, and human assistive technologies. Focuses on three main components: biomechanics, numerical techniques that allow multi-body dynamics simulation with environmental interaction and optimization, and basic robotics techniques and implementation skills. Students integrate the components into a final robotic system project of their choosing through which they must demonstrate their understanding of dynamics and control and test hypothesized design principles."
+                - number: 6.UAR
+                  name: Seminar in Undergraduate Advanced Research
+                  units: 6
+                  dept: EECS
+                  type: Communication
+                  description: Instruction in effective undergraduate research, including choosing and developing a research topic, surveying previous work and publications, research topics in EECS and the School of Engineering, industry best practices, design for robustness, technical presentation, authorship and collaboration, and ethics. Students engage in extensive written and oral communication exercises, in the context of an approved advanced research project.
+                - number: 21M.600
+                  name: Introduction to Acting
+                  units: 9
+                  dept: HASS
+                  type: Theatre
+                  description: "Explores the actor's tools: body, voice, mind, imagination, and the essential self. Through studio exercises, students address issues of honesty and creativity in the theatrical moment, and begin to have a sense of their strengths and limitations as communicating theatrical artists. Provides an opportunity for students to discover their relationship to 'the other' in the acting partner, the group, the environment, and the audience."
+
+            - term: Spring 2022
+              classes:
+                - number: 2.12
+                  name: Introduction to Robotics
+                  dept: MechE
+                  type: Advanced Elective
+                  description: Cross-disciplinary studies in robot mechanics and intelligence. Emphasizes physical understanding of robot kinematics and dynamics, differential motion and energy method, design and control of robotic arms and mobile robots, and actuators, drives, and transmission. Second half of course focuses on algorithmic thinking and computation, computer vision and perception, planning and control for manipulation, localization and navigation, machine learning for robotics, and human-robot systems. Weekly laboratories include brushless DC motor control, design and fabrication of robotic arms and vehicles, robot vision and navigation, and programming and system integration using Robot Operating System (ROS). Group term project builds intelligent robots for specific applications of interest. 
+                - number: 2.S994I
+                  name: Junior Pappalardo Apprenticeship
+                  dept: MechE
+                  type: Advanced Elective
+                  description: The Pappalardo Apprentice series is designed to further develop fabrication skills, and provide mentor training and opportunities for peer-to-peer mentoring. The objective is to push the boundaries of the lab experience, further developing students' skills and the workspace as one of the safest, most productive, positive, and creative labs on campus. The program has two primary areas of emphasis.<br><i>1. Peer mentoring.</i> Apprentices are undergraduate lab assistants for 2.007, required signing-on to a regularly scheduled 2.007 lab section and an additional three-hour lab block to assist 2.007 students with fabrication, including machining, hand-tool use, materials and supplies assistance, brainstorming, and general peer-to-peer support.<br><i>2. Project work.</i> Apprentices will participate in a series of seminars and clinics to refresh and further their fabrication knowledge and hands-on skills, including mill and lathe use, CAD/CAM, and patternmaking. Weekly seminars and practicum cover a variety of topics such as shop best practices, machine setup, chip formation, fixturing, material selection, and physical metallurgy. Junior apprentices have the full-term project of fabricating a Stirling engine.
+                - number: 6.832
+                  name: Underactuated Robotics
+                  dept: EECS
+                  type: Graduate
+                  description: Covers nonlinear dynamics and control of underactuated mechanical systems, with an emphasis on computational methods. Topics include the nonlinear dynamics of robotic manipulators, applied optimal and robust control and motion planning. Discussions include examples from biology and applications to legged locomotion, compliant manipulation, underwater robots, and flying machines.
+                - number: 17.265
+                  name: Public Opinion and American Democracy
+                  dept: HASS
+                  type: PoliSci
+                  description: Introduces students to public opinion in politics and public policymaking. Surveys theories of political psychology and political behavior. Examines empirical research on public understanding of and attitudes towards important issues, including war, economic and social policies, and moral questions.
+                - number: 3.985
+                  name: Archaeological Science
+                  dept: HASS
+                  type: Material Sci/Eng
+                  description: Pressing issues in archaeology as an anthropological science. Stresses the natural science and engineering methods archaeologists use to address these issues. Reconstructing time, space, and human ecologies provides one focus; materials technologies that transform natural materials to material culture provide another. Topics include 14C dating, ice core and palynological analysis, GIS and other remote sensing techniques for site location, organic residue analysis, comparisons between Old World and New World bronze production, invention of rubber by Mesoamerican societies, analysis and conservation of Dead Sea Scrolls.
+
+            - term: Fall 2021
+              classes:
+                - number: 2.005
+                  name: Thermal-Fluids Engineering I
+                  dept: MechE
+                  type: Core
+                  description: Integrated development of the fundamental principles of thermodynamics, fluid mechanics, and heat transfer, with applications. Focuses on the first and second laws of thermodynamics, mass conservation, and momentum conservation, for both closed and open systems. Entropy generation and its influence on the performance of engineering systems. Introduction to dimensionless numbers. Introduction to heat transfer-conduction, convection, and radiation. Steady-state and transient conduction. Finned surfaces. The heat equation and the lumped capacitance model. Coupled and uncoupled fluid models. Hydrostatics. Inviscid flow analysis and Bernoulli equation. Navier-Stokes equation and its solutions. Viscous internal flows, head losses, and turbulence. Introduction to pipe flows and Moody chart.
+                - number: 2.671
+                  name: Measurement and Instrumentation
+                  dept: MechE
+                  type: Core
+                  description: Experimental techniques for observation and measurement of physical variables such as force, strain, temperature, flow rate, and acceleration. Emphasizes principles of transduction, measurement circuitry, MEMS sensors, Fourier transforms, linear and nonlinear function fitting, uncertainty analysis, probability density functions and statistics, system identification, electrical impedance analysis and transfer functions, computer-aided experimentation, and technical reporting. Typical laboratory experiments involve oscilloscopes, electronic circuits including operational amplifiers, thermocouples, strain gauges, digital recorders, lasers, etc. Basic material and lab objectives are developed in lectures. Instruction and practice in oral and written communication provided.
+                - number: 6.014
+                  name: Electromagnetic Fields, Forces and Motion
+                  dept: EECS
+                  type: Header
+                  description: Study of electromagnetics and electromagnetic energy conversion leading to an understanding of devices, including electromagnetic sensors, actuators, motors and generators. Quasistatic Maxwell's equations and the Lorentz force law. Studies of the quasistatic fields and their sources through solutions of Poisson's and Laplace's equations. Boundary conditions and multi-region boundary-value problems. Steady-state conduction, polarization, and magnetization. Charge conservation and relaxation, and magnetic induction and diffusion. Extension to moving materials. Electric and magnetic forces and force densities derived from energy, and stress tensors. Extensive use of engineering examples. Students taking graduate version complete additional assignments.
+                - number: 14.01
+                  name: Principles of Microeconomics
+                  dept: HASS
+                  type: Economics
+                  description: Introduces microeconomic concepts and analysis, supply and demand analysis, theories of the firm and individual behavior, competition and monopoly, and welfare economics. Applications to problems of current economic policy.
+
+
+            - term: Spring 2021
+              classes:
+                - number: 2.003
+                  name: Dynamics and Control I
+                  dept: MechE
+                  type: Core
+                  description: Introduction to the dynamics and vibrations of lumped-parameter models of mechanical systems. Kinematics. Force-momentum formulation for systems of particles and rigid bodies in planar motion. Work-energy concepts. Virtual displacements and virtual work. Lagrange's equations for systems of particles and rigid bodies in planar motion. Linearization of equations of motion. Linear stability analysis of mechanical systems. Free and forced vibration of linear multi-degree of freedom models of mechanical systems; matrix eigenvalue problems.
+                - number: 2.007
+                  name: Design and Manufacturing I
+                  dept: MechE
+                  type: Core
+                  description: Develops students' competence and self-confidence as design engineers. Emphasis on the creative design process bolstered by application of physical laws. Instruction on how to complete portfolio on schedule and within budget. Robustness and manufacturability are emphasized. Subject relies on active learning via a major design-and-build project. Lecture topics include idea generation, estimation, concept selection, visual thinking, computer-aided design (CAD), mechanism design, machine elements, basic electronics, technical communication, and ethics. 
+                - number: 6.302
+                  name: Feedback System Design
+                  dept: EECS
+                  type: Advanced Elective
+                  description: Learn-by-design introduction to modeling and control of discrete- and continuous-time systems, from classical analytical techniques to modern computational strategies. Topics include modeling (difference/differential equations, natural frequencies, transfer functions, frequency response, impedances);  performance metrics (stability, tracking, disturbance rejection); classical design (root-locus, PID, lead-lag); state-space (ABCD matrices, pole placement, LQR, observers); and data-driven design (regression,identification, model-based control). Students apply concepts introduced in lectures and online assignments to design labs that include discussion-based checkoffs. In lab, students use circuits, sensors, actuators, and a microcontroller to design, build and test controllers for, e.g., propeller-actuated positioners, magnetic levitators, and two-wheel balancers. Students taking graduate version complete additional assignments.
+                - number: 6.08
+                  name: Interconnected Embedded Systems
+                  dept: EECS
+                  type: Introductory
+                  description: Introduction to embedded systems in the context of connected devices, wearables, and the "Internet of Things" (IoT). Topics include microcontrollers, energy utilization, algorithmic efficiency, interfacing with sensors, networking, cryptography, and local versus distributed computation. Students design, make, and program an Internet-connected wearable or handheld device. In final project, student teams design and demo their own cloud-connected IoT system. 
+                - number: 11.001
+                  name: Introduction to Urban Design and Development
+                  dept: HASS
+                  type: Urban Studies/Planning
+                  description: Examines the evolving structure of cities and the way that cities, suburbs, and metropolitan areas can be designed and developed. Surveys the ideas of a wide range of people who have addressed urban problems. Stresses the connection between values and design. Demonstrates how physical, social, political and economic forces interact to shape and reshape cities over time.
+
+            - term: Fall 2020
+              classes:
+                - number: 2.001
+                  name: Mechanics and Materials I
+                  dept: MechE
+                  type: Core
+                  description: Introduction to statics and the mechanics of deformable solids. Emphasis on the three basic principles of equilibrium, geometric compatibility, and material behavior. Stress and its relation to force and moment; strain and its relation to displacement; linear elasticity with thermal expansion. Failure modes. Application to simple engineering structures such as rods, shafts, beams, and trusses. Application to biomechanics of natural materials and structures.
+                - number: 2.086
+                  name: Numerical Computation for Mechanical Engineers
+                  dept: MechE
+                  type: Core
+                  description: Covers elementary programming concepts, including variable types, data structures, and flow control. Provides an introduction to linear algebra and probability. Numerical methods relevant to MechE, including approximation (interpolation, least squares, and statistical regression), integration, solution of linear and nonlinear equations, and ordinary differential equations. Presents deterministic and probabilistic approaches. Uses examples from MechE, particularly from robotics, dynamics, and structural analysis. Assignments require MATLAB programming. 
+                - number: 6.036
+                  name: Introduction to Machine Learning
+                  dept: EECS
+                  type: Header
+                  description: Introduces principles, algorithms, and applications of machine learning from the point of view of modeling and prediction; formulation of learning problems; representation, over-fitting, generalization; clustering, classification, probabilistic modeling; and methods such as support vector machines, hidden Markov models, and neural networks. Students taking graduate version complete additional assignments. 
+                - number: 6.006
+                  name: Introduction to Algorithms
+                  dept: EECS
+                  type: Foundation
+                  description: Introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems. Emphasizes the relationship between algorithms and programming, and introduces basic performance measures and analysis techniques for these problems.
+                - number: "17.20"
+                  name: Introduction to the American Political Process
+                  dept: HASS
+                  type: PoliSci
+                  description: Provides a substantive overview of US politics and an introduction to the discipline of political science. Surveys the institutional foundations of US politics as well as the activities of political elites, organizations, and ordinary citizens. Explores the application of general political science concepts and analytic frameworks to specific episodes and phenomena in US politics.
+                - number: 3.091
+                  name: Introduction to Solid-State Chemistry
+                  dept: GIR
+                  description: Basic principles of chemistry and their application to engineering systems. The relationship between electronic structure, chemical bonding, and atomic order. Characterization of atomic arrangements in crystalline and amorphous solids&#58; metals, ceramics, semiconductors, and polymers. Topical coverage of organic chemistry, solution chemistry, acid-base equilibria, electrochemistry, biochemistry, chemical kinetics, diffusion, and phase diagrams. Examples from industrial practice (including the environmental impact of chemical processes), from energy generation and storage (e.g., batteries and fuel cells), and from emerging technologies (e.g., photonic and biomedical devices).
+
+
+            - term: Spring 2020
+              classes:
+                - number: 6.002
+                  name: Circuits and Electronics
+                  dept: EECS
+                  type: Foundation
+                  description: Fundamentals of linear systems and abstraction modeling through lumped electronic circuits. Linear networks involving independent and dependent sources, resistors, capacitors and inductors. Extensions to include nonlinear resistors, switches, transistors, operational amplifiers and transducers. Dynamics of first- and second-order networks; design in the time and frequency domains; signal and energy processing applications. Design exercises. Weekly laboratory with microcontroller and transducers.
+                - number: 6.004
+                  name: Computation Structures
+                  dept: EECS
+                  type: Foundation
+                  description: Provides an introduction to the design of digital systems and computer architecture. Emphasizes expressing all hardware designs in a high-level hardware language and synthesizing the designs. Topics include combinational and sequential circuits, instruction set abstraction for programmable hardware, single-cycle and pipelined processor implementations, multi-level memory hierarchies, virtual memory, exceptions and I/O, and parallel systems.
+                - number: 6.042
+                  name: Math for Computer Science
+                  dept: EECS
+                  type: Math/Probability
+                  description: Elementary discrete mathematics for science and engineering, with a focus on mathematical tools and proof techniques useful in computer science. Topics include logical notation, sets, relations, elementary graph theory, state machines and invariants, induction and proofs by contradiction, recurrences, asymptotic notation, elementary analysis of algorithms, elementary number theory and cryptography, permutations and combinations, counting tools, and discrete probability.
+                - number: 18.03
+                  name: Differential Equations
+                  dept: Math
+                  type: Engineering
+                  description: Study of differential equations, including modeling physical systems. Solution of first-order ODEs by analytical, graphical, and numerical methods. Linear ODEs with constant coefficients. Complex numbers and exponentials. Inhomogeneous equations&#58; polynomial, sinusoidal, and exponential inputs. Oscillations, damping, resonance. Fourier series. Matrices, eigenvalues, eigenvectors, diagonalization. First order linear systems&#58; normal modes, matrix exponentials, variation of parameters. Heat equation, wave equation. Nonlinear autonomous systems&#58; critical point analysis, phase plane diagrams.
+                - number: 21W.747
+                  name: Rhetoric
+                  dept: HASS
+                  type: Writing
+                  description: For students with a special interest in learning how to make forceful arguments in oral and written form. Studies the forms and structures of argumentation, including organization of ideas, awareness of audience, methods of persuasion, evidence, factual vs. emotional argument, figures of speech, and historical forms and uses of arguments.
+
+            - term: IAP 2020
+              classes:
+                - number: "2.670"
+                  name: Mechanical Engineering Tools
+                  dept: MechE
+                  type: Core
+                  units: 3
+                  description: Introduces the fundamentals of machine tools use and fabrication techniques. Students work with a variety of machine tools including the bandsaw, milling machine, and lathe. Mechanical Engineering students are advised to take this subject in the first IAP after declaring their major. Enrollment may be limited due to laboratory capacity. 
+                - number: 6.176
+                  name: "Pokerbots Competition"
+                  dept: EECS
+                  type: Elective
+                  units: 6
+                  description: Build autonomous poker players and acquire the knowledge of the game of poker. Showcase decision making skills, apply concepts in mathematics, computer science and economics. Provides instruction in programming, game theory, probability and statistics and machine learning.
+
+            - term: Fall 2019
+              classes:
+                - number: 6.A01
+                  name: Mens et Manus
+                  dept: EECS
+                  type: Seminar
+                  units: 6
+                  description: This seminar provides opportunities to learn to use modern fabrication techniques such as laser cutting and 3D printing as well as state-of-the-art microcontrollers to design and build your own novel brushless motor. Learn how to apply principles from your classroom experiences in physics and math to real-world design problems, and then build your design using MIT's state-of-the-art prototyping facilities.
+                - number: 18.022
+                  name: Calculus II
+                  dept: GIR
+                  description: Calculus of several variables. More mathematically rigorous than traditional Calculus II. Vector algebra, dot product, matrices, determinant. Functions of several variables, continuity, differentiability, derivative. Parametrized curves, arc length, curvature, torsion. Vector fields, gradient, curl, divergence. Multiple integrals, change of variables, line integrals, surface integrals. Stokes' theorem in one, two, and three dimensions.
+                - number: 8.022
+                  name: Physics II
+                  dept: GIR
+                  description: Electromagnetism and electrostatics. Mathematically advanced compared to traditional Physics II. Electric charge, Coulomb's Law, electric structure of matter. Conductors and dielectrics. Electrostatic and magnetic vector potential, electrostatic energy. Electric currents, magnetic fields, and Ampere's law. Properties of dielectrics and magnetic materials. Time-varying fields and Faraday's law of induction. Basic electric circuits. Electromagnetic waves and Maxwell's equations, in both differential and integral forms.
+                - number: 7.012
+                  name: Introductory Biology
+                  dept: GIR
+                  description: Exploration into areas of current research in molecular and cell biology, immunology, neurobiology, human genetics, biochemistry, and evolution. Enrollment limited to seating capacity of classroom.
+                - number: 17.03
+                  name: Introduction to Political Thought
+                  dept: HASS
+                  type: PoliSci
+                  description: Examines major texts in the history of political thought and considers how they contribute to a broader conversation about freedom, equality, democracy, rights, and the role of politics in human life. Areas covered may include ancient, modern, contemporary, or American political thought.
+
+            - term: Prior Credit
+              classes:
+                - number: 6.0001
+                  name: Introduction to Computer Science
+                  dept: EECS
+                  type: Programming Skills
+                  units: 6
+                  description: Introduction to computer science and programming for students with little or no programming experience. Students develop skills to program and use computational techniques to solve problems. Topics include the notion of computation, Python, simple algorithms and data structures, testing and debugging, and algorithmic complexity. 
+                - number: 18.01
+                  name: Calculus I
+                  dept: GIR
+                  description: Differentiation and integration of functions of one variable, with applications. Informal treatment of limits and continuity. Differentiation&#58; definition, rules, application to graphing, rates, approximations, and extremum problems. Indefinite integration; separable first-order differential equations. Definite integral; fundamental theorem of calculus. Applications of integration to geometry and science. Elementary functions. Techniques of integration. Polar coordinates. L'Hopital's rule. Improper integrals. Infinite series&#58; geometric, p-harmonic, simple comparison tests, power series for some elementary functions.
+                - number: 8.01
+                  name: Physics I
+                  dept: GIR
+                  description: Introduces classical mechanics. Space and time&#58; straight-line kinematics; motion in a plane; forces and static equilibrium; particle dynamics, with force and conservation of momentum; relative inertial frames and non-inertial force; work, potential energy and conservation of energy; kinetic theory and the ideal gas; rigid bodies and rotational dynamics; vibrational motion; conservation of angular momentum; central force motions; fluid mechanics. 
+- name: experience
+  places:
+    - name: Meta
+      type: industry
+      location: Redmond, WA
+      title: Robotics Hardware Research Engineer
+      byline: Meta Robotics Studio
+      start: August 2025
+      priority: 1
+      bullets:
+        - Building robots!
+    - name: MIT Biomimetic Robotics Laboratory
+      type: research
+      location: Cambridge, MA
+      title: Graduate Student (S.M.)
+      byline: Brushless DC Motor Modeling and Controller Development
+      start: September 2023
+      end: May 2025
+      priority: 1
+      bullets:
+        - Designed test hardware and conducted experiments to characterize motors' electromagnetic and mechanical behavior.
+        - Created a novel low-level current controller to improve bandwidth and torque accuracy.
+        - Integrated electronics for new quadruped robot. Supported humanoid hardware systems (debugging, repairs).
+    - name: Apple
+      type: industry
+      location: Cupertino, CA
+      title: Concept Prototyping Engineering Intern
+      byline: Mechanical/Electrical Hardware Development
+      start: June 2023
+      end: September 2023
+      priority: 1
+      bullets:
+        - Designed (in NX) and fabricated confidential mechanical and electrical hardware prototypes.
+        - Wrote and executed test plans and developed custom instrumentation to evaluate and downselect prototype designs.
+    - name: MIT Mechatronics Research Laboratory
+      type: research
+      location: Cambridge, MA
+      title: Undergraduate Researcher
+      byline: Rotation-enabled Multi-tip Active Probe Atomic Force Microscopy
+      start: August 2022
+      end: May 2023
+      priority: 3
+      bullets:
+        - Characterized sensors and actuators to position and rotate of samples with sub-micron precision for microscopy.
+        - Integrated piezoelectric actuators, DC stepper motors, optical hardware, and FPGA into atomic force microscope.
+    - name: Tesla
+      type: industry
+      location: Palo Alto, CA
+      title: Mechanical Design Engineering Team
+      byline: Residential Power Electronics
+      start: May 2022
+      end: August 2022
+      priority: 1
+      bullets:
+        - Owned design (in CATIA v6) of electromechanical assembly with sheet metal and injection molded plastic parts.
+        - Released designs (drawings, tolerance analysis, GD&T) and performed DFM on aforementioned design.
+        - Worked with vendors and manufacturing engineers to transition design from prototypes to high-volume production.
+        - Conducted design study to optimize compliance and strength of high-voltage connector using ANSYS structural FEA.
+        - Developed an NPI assembly station for on-site prototype builds of Powerwall 3.
+        - Built and instrumented Powerwall units for cross-functional validation testing by thermal and electrical teams.
+    - name: Eli Lilly
+      type: industry
+      location: Indianapolis, IN
+      title: Manufacturing and Robotics Engineering Intern
+      byline: Global Robotics Program
+      start: June 2021
+      end: August 2021
+      priority: 3
+      bullets:
+        - Integrated Microsoft Excel with OSIsoft Pi to automate the creation of assembly line monitoring dashboard that enabled process engineers to improve efficiency on the autoinjector assembly line for Trulicity, one of Lilly's most important products
+        - Developed a robotic warehouse automation strategy that utilizes industrial AGVs and ASRS to automate the loading of finished drug product onto delivery vehicles
+        - Designed high density labware for robotic transportation, inspection, storage, and testing of lab samples for quality and safety monitoring
+    - name: MIT Aerospace Controls Laboratory
+      type: research
+      location: Cambridge, MA
+      title: Undergraduate Researcher
+      byline: Sensor Fusion Algorithms for Robotics
+      start: June 2020
+      end: May 2021
+      priority: 2
+      bullets:
+        - Developed a platform-agnostic ROS node and custom messages that runs CLIPPER and CLEAR, a pairwise and multi-way matching algorithm, respectively, to be deployed on any hardware or simulation stack
+        - Laid out framework for developing and integrating other ROS algorithm nodes
+        - Developed an adapter node that connects the Army Research Lab's Unity-based simulator
+        - Helped develop the MIXER algorithm, a principled method for fusing associations across multiple modalities of sensing/perceptions
+        - Developed a software suite that leveraged machine learning to detect objects and extracted their 3D positions (using odometry and LiDAR), color, and SIFT feature descriptors
+        - Created a MIXER demonstration on a dataset collected using a Clearpath Jackal with a Intel RealSense camera and Velodyne LiDAR sensor
+    - name: MIT Space Telecommunications, Astronomy, and Radiation Laboratory
+      type: research
+      location: Cambridge, MA
+      title: Undergraduate Researcher
+      byline: Test Development for Low-Power CubeSat Actuator
+      start: April 2020
+      end: September 2020
+      priority: 3
+      bullets:
+        - Designed and fabricated a mechanical system for conducting characterization and failure testing.
+        - Wrote testing scripts to characterize the lifespan and actuation properties of our SMA-based hinge.
+    - name: MIT Solar Electric Vehicle Team
+      type: engineering team
+      location: Cambridge, MA
+      title: Suspension Design Lead
+      start: August 2019
+      end: May 2022
+      priority: 2
+      bullets:
+        - Appointed Suspension Design Lead; researched design strategies, guided new members with suspension-related design projects, presented and provided feedback on design reviews
+        - Mechanical subteam member; modeled suspension systems in CAD, generated CAM toolpaths, set-up and executed CNC machining operations, assembled car subsystems
+    - name: San Diego Supercomputer Center
+      type: research
+      location: San Diego, CA
+      title: High School Researcher
+      byline: Goetz Lab
+      start: June 2018
+      end: July 2019
+      priority: 3
+      bullets:
+        - Developed Python workflow tools as part of lab's machine learning framework
+        - Tested lab software on specific molecules
+        - Administered a compute cluster of nodes formerly used in a supercomputer
+        - Conducted benchmark calculations of quantum mechanical methods
+    - name: FRC Team 3128 Aluminum Narwhals
+      type: engineering team
+      location: San Diego, CA
+      title: President, Head of Programming/Electronics
+      location: San Diego, CA
+      start: August 2015
+      end: June 2019
+      priority: 3
+      bullets:
+        - Elected President; worked with team leads and mentors to make high-level decisions on robot design, team policy, competition participation, team finances, annual summer camp, and social/recruiting events.
+        - Appointed Head of Programming/Electronics; led development of robot control code stack and integration of electronics systems (motor controllers, pneumatics, cameras, rotary encoders)
+        - Electronics/programming subteam member; wrote robot control code, wired electronics, plumbed pneumatics, maintained/repaired in competitions.
+
+- name: projects
+  projects:
+    - name: High-Precision Dynamometer
+      affiliation: MIT Biomimetic Robotics Laboratory
+      type: research
+      start: October 2024
+      end: January 2025
+      priority: 1
+      bullets:
+        - Designed precision alignment mechanism that utilized linear guide rails, leveling bolts, and spherical washers.
+        - Performed hand calculations and FEA simulations to validate stiffness, strength, and precision.
+        - Fabricated entire system myself in machine shop with mill and waterjet, and performed validation testing.
+    - name: Analog Wein Bridge Oscillator
+      affiliation: 18.385
+      type: class
+      start: April 2024
+      end: May 2024
+      priority: 2
+      bullets:
+        - Used nonlinear analysis techniques to model a Wein Bridge oscillator circuit, both fully linear and stabilized with a incandescent lightbulb
+        - Modelled the saturation of the operational amplifier, which demonstrates a degenerate Hopf bifurcation.
+        - Stabilized circuit with an incandescent lightbulb and I developed a differential equation to model the radiative heat transfer and temperature of the lightbulb filament
+        - Used analysis and experimental characterization of the lightbulb to specify component values to create stable oscillations that accurately matched the model.
+    - name: Cast Iron Camelback Straightedge
+      affiliation: MIT Pappalardo Lab Machine Shop
+      type: class
+      start: February 2023
+      end: April 2023
+      priority: 1
+      bullets:
+        - Modeled in Solidworks and generated CAM toolpath with Autodesk HSMWorks CAM, ran toolpath on CNC mill to generate positive mold, and hand-packed two-part flask with green sand.
+        - After pour, finished flat surface by milling, surface-grinding, and hand-scraping against granite reference block.
+    - name: Dorm Room Smart Upgrades
+      type: personal
+      start: January 2022
+      end: September 2022
+      priority: 3
+      bullets:
+        - Connected light switches and door handle to Apple Home.
+    - name: Horizontal Throwing Arm Robot
+      affiliation: 2.74
+      type: class
+      start: October 2022
+      end: December 2022
+      priority: 2
+      bullets:
+        - Laid out assembly design architecture and designed many components of 3-DOF robot arm with one spring-loaded joint.
+        - Threw projectiles at up to 5 m/s.
+    - name: Autonomous Excavation Robot
+      affiliation: 2.12
+      type: class
+      start: February 2022
+      end: May 2022
+      priority: 2
+      bullets:
+        - Collaborated on system-level design and component selection
+        - Designed many mechanical components for fabrication with machine tools and rapid prototyping
+        - Wrote low-level feedback control nodes in ROS
+        - Wrote April Tag-based localization system
+        - Wrote trajectory planner and execution system
+    - name: Stirling Engine
+      affiliation: MIT Pappalardo Lab Machine Shop
+      type: class
+      start: February 2022
+      end: May 2022
+      priority: 2
+      bullets: 
+        - Modeled desktop-sized Stirling engine in Solidworks, containing over a dozen parts.
+        - Fabricated with CNC and manual machining on the mill and lathe.
+        - Validated precision of machning by operating with small burner, achieving speeds of 300 RPM.
+    - name: Egg-Flipping Spatula Controller
+      affiliation: 6.832
+      type: class
+      start: March 2022
+      end: May 2022
+      priority: 3
+      bullets:
+        - Developed a trajectory optimization-based controller to flip an egg upside down for making over-easy fried eggs.
+        - Derived and implemented custom constraints to encode contact dynamics.
+    - name: Solar Car Suspension Design
+      affiliation: MIT Solar Electric Vehicle Team
+      type: engineering team
+      start: September 2021
+      end: March 2022
+      priority: 1
+      bullets:
+        - Lead of Suspension Design team for 2024 vehicle; held design reviews and gave DR feedback for other subsystems.
+        - Derived hand calculations and wrote MATLAB analysis tools for designing double A-arm front suspension geometry.
+        - Modeled trailing-arm suspension design in Solidworks and validated strength to regulations with FEA simulations.
+    - name: Moisture Sensor-Based Automated Plant-Watering Experimental Setup
+      affiliation: 2.671
+      type: class
+      start: September 2021
+      end: December 2021
+      priority: 3
+      bullets:
+        - Constructed experimental setup that constantly monitors soil moisture level and pumps water to maintain it.
+    - name: Sophomore Capstone Competition Robot
+      affiliation: 2.007
+      type: class
+      start: February 2021
+      end: May 2021
+      priority: 2
+      bullets:
+        - Designed robot that was able to extend to twice its height to lift 8kg, push game elements, and ride down (or cut) a zipline.
+        - Wrote dead-reckoned autonomous routine.
+        - Built entire robot using hand tools in my dorm room due to pandemic restrictions.
+    - name: Solar Car Rear Suspension Machining
+      affiliation: MIT Solar Electric Vehicle Team
+      type: engineering team
+      start: October 2019
+      end: January 2020
+      priority: 3
+      bullets:
+        - Made 3-axis CNC toolpaths for shock mounts using Autodesk HSMWorks
+        - Prepped stock by facing an drilling with manual milling
+        - Executed and monitored toolpath
+    - name: Brushless DC Motor
+      affiliation: 6.a01
+      type: class
+      start: September 2019
+      end: October 2019
+      priority: 2
+      bullets:
+        - Designed 3D-printed rotor, with press-fit permanent magnets, and stator housing with hall-effect sensors
+        - Wound stator coils around screws with a drill
+        - Designed laser-cut electronics panel for microcontroller and dual H-bridge
+        - Wrote microcontroller code to run basic electronic speed control
+    - name: Sun-Tracking Solar Panel
+      type: class
+      start: May 2018
+      end: May 2018
+      priority: 3
+      bullets:
+        - Designed and 3D printed the gearing and rotating platforms to give the panel 2 degrees of rotational freedom.
+        - Wrote low-level code on an Arduino to translate from serial inputs to servo commands.
+        - wrote an OpenCV app in Java that located the sun in a webcam view and issued servo commands to drive the panel to point towards the sun.
+    - name: Smartphone-Controlled Portable Phoropter
+      type: personal
+      start: August 2017
+      end: May 2018
+      priority: 2
+      bullets:
+      - Invented a patent-pending, low-cost, and portable device used to determine eyeglass prescriptions by incorporating a variable focal length liquid lens, Arduino, iPhone, projective lens array, and 3D-printed housing.
+      - Won the Best in Category Award at the 2018 Intel ISEF and Finalist Award at the 2019 Regeneron Science Talent Search.
+- name: skills
+  sets:
+    - name: Mechanical Design
+      skills:
+        - CAD (NX, CATIA v6, Solidworks, Inventor, Fusion 360, Onshape)
+        - FEA Simulation (ANSYS, Solidworks)
+        - PLM (Teamcenter, ENOVIA, Solidworks PDM)
+        - Engineering Drawings
+        - GD&T
+    - name: Design for Manufacturing (DFM)
+      skills: 
+        - CNC Machining
+        - Injection Molding
+        - Wire EDM
+        - Sheet Metal Stamping
+        - Casting
+    - name: Hands-On Fabrication
+      skills:
+        - CNC Machining (Milling Machine, Lathe)
+        - CAM (HSMWorks, MasterCAM)
+        - Sand Casting
+        - Waterjet Cutting
+        - Rapid Prototyping (3D Printing, Laser Cutting)
+        - Workshop Tools (Drill/Driver, Cutting, Finishing)
+    - name: Electronics/Embedded Systems
+      skills: 
+        - Field-Oriented Control
+        - Sensors (Magnetic/Optical Encoder, IMU)
+        - Communication Protocols (CAN, I2C, SPI, UART, Ethernet)
+        - Instrumentation (Oscilloscope, Function Generator, Digital Multimeter, DC Power Supply)
+        - PCB Layout (EAGLE)
+        - Wire Harness Design/Assembly
+        - Breadboarding
+        - Soldering
+        - Microcontrollers (STM32, ESP32, Raspberry Pi, Arduino)
+    - name: Scientific Computing and Programming
+      skills: 
+        - MATLAB
+        - Python (NumPy, SciPy, Pandas)
+        - C/C++
+        - LabVIEW
