@@ -1,0 +1,93 @@
+---
+---
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+
+    <title>Ronak Roy</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/assets/css/main.css">
+  </head>
+  <body>
+    <div class="content">
+        <h1>Ronak Roy</h1>
+        <div class="byline"><a href="mailto:me@ronakroy.com">me@ronakroy.com</a> • <a href="https://linkedin.com/in/ronak-roy">linkedin.com/in/ronak-roy</a></div>
+        
+        <h2>Education</h2>
+        <hr>
+        {% for section in site.data.cv %}
+            {% if section.name == "education" %}
+                {% for school in section.schools %}
+                    <div style="display:flex">
+                        <div style="flex-grow:2"><b>{{ school.name }}</b></div>
+                        <div style="flex-shrink:0">{{ school.location }}</div>
+                    </div>
+                    {% for degree in school.degrees %}
+                        <div style="display:flex" data-target="terms-{{degree.title | remove: ' '}}">
+                            <div style="flex-grow:2"><u>{{ degree.title }}</u> {{ degree.byline }}</div>
+                            <div style="flex-shrink:0"><i>{{ degree.end }}</i></div>
+                        </div>
+                    {% endfor %}
+                    <i>Coursework Focus:</i> {{ school.focuses | join:", " }}
+                {% endfor %}
+            {% endif %}
+        {% endfor %}
+
+        <h2>Experience</h2>
+        <hr>
+        {% for section in site.data.cv %}{% if section.name == "experience" %}
+            {% for place in section.places %}
+                    <div style="display:flex; margin-top:8px;">
+                        <div style="flex-grow:2"><b>{{ place.name }}</b></div>
+                        <div style="flex-shrink:0">{{ place.location }}</div>
+                    </div>
+                    <div style="display:flex">
+                        <div style="flex-grow:2"><u>{{ place.title }}:</u> {{ place.byline }}</div>
+                        <div style="flex-shrink:0"><i>{{ place.start }}—{% if place.end %}{{ place.end }}{% else %}Present{% endif %}</i></div>
+                    </div>
+                    <ul>
+                        {% for bullet in place.bullets %}
+                            <li>{{ bullet }}</li>
+                        {% endfor %}
+                    </ul>
+            {% endfor %}
+        {% endif %}{% endfor %}
+
+        <h2>Projects</h2>
+        <hr>
+        {% for section in site.data.cv %}{% if section.name == "projects" %}
+            {% for project in section.projects %}
+                    <div style="display:flex; margin-top:8px;">
+                        <div style="flex-grow:2"><b>{{ project.name }}</b>{% if project.affiliation %} | {{project.affiliation}}{% endif %}</div>
+                        <div style="flex-shrink:0"><i>{{ project.start }}—{% if project.end %}{{ project.end }}{% else %}Present{% endif %}</i></div>
+                    </div>
+                    <ul>
+                        {% for bullet in project.bullets %}
+                            <li>{{ bullet }}</li>
+                        {% endfor %}
+                    </ul>
+            {% endfor %}
+        {% endif %}{% endfor %}
+
+        <h2>Skills</h2>
+        <hr>
+        {% for section in site.data.cv %}{% if section.name == "skills" %}
+            {% for skillset in section.sets %}
+            <div style="margin-top: 8px">
+                <b>{{ skillset.name }}:</b> {{ skillset.skills | join:", " }}
+            </div>
+            {% endfor %}
+        {% endif %}{% endfor %}
+         <!-- | join:", " }} -->
+
+    </div>
+  </body>
+</html>
