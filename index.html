@@ -31,9 +31,27 @@
                         <div style="flex-shrink:0">{{ school.location }}</div>
                     </div>
                     {% for degree in school.degrees %}
-                        <div style="display:flex" data-target="terms-{{degree.title | remove: ' '}}">
+                        <div class="button" style="display:flex" data-target="terms-{{degree.title | remove: ' '}}">
+                            {% include showhide.html %}
                             <div style="flex-grow:2"><u>{{ degree.title }}</u> {{ degree.byline }}</div>
                             <div style="flex-shrink:0"><i>{{ degree.end }}</i></div>
+                        </div>
+                        <div class="hidden" id="terms-{{degree.title | remove: ' '}}">
+                            {% for term in degree.terms %}
+                            <div style="display:flex;align-items: center;margin: 8px 0px;">
+                                <div style="flex-shrink:0; width: 80px;">{{ term.term }}</div>
+                                <div style="display:flex; flex-wrap:wrap;">
+                                    {% for class in term.classes %}
+                                        <div class="button" data-target="class-{{class.number | remove: '.'}}" style="display:flex; margin:0px 12px; padding-right:4px;">
+                                            <div class="info"><span>&#8505;</span></div> {{class.number}} {{class.name}}
+                                        </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% for class in term.classes %}
+                            {% include class.html class=class %}
+                            {% endfor %}
+                        {%endfor%}
                         </div>
                     {% endfor %}
                     <i>Coursework Focus:</i> {{ school.focuses | join:", " }}
@@ -89,5 +107,34 @@
          <!-- | join:", " }} -->
 
     </div>
+
+    <script>
+        const buttons = document.querySelectorAll('.button');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetId = button.getAttribute('data-target');
+                const targetDiv = document.getElementById(targetId);
+
+                if (targetDiv.classList.contains("class-description")) {
+                    document.querySelectorAll('.class-description').forEach(classDescription => {
+                        if (classDescription.id != targetId) classDescription.classList.add('hidden');
+                    });
+                }
+
+                if (targetDiv) {
+                    // Toggle the 'hidden' class
+                    targetDiv.classList.toggle('hidden');
+                }
+                
+                const showHide = button.querySelectorAll('.showhide');
+                if (showHide[0]) {
+                    showHide[0].querySelectorAll('span').forEach(span => {
+                        span.classList.toggle('hidden');
+                    });
+                }
+            });
+        });
+    </script>
   </body>
 </html>
