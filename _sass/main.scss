@@ -63,8 +63,36 @@ ul {
     background: #e9e9e9;
   }
 
-  &:hover {
+  &.filter {
+    display:flex;
+    align-items: center;
+    font-size: 14pt;
+    padding: 6px 4px 4px 5px;
+    line-height: 1;
+    background: #f0f0f0;
+  }
+
+  &.moreless {
+    text-align: center;
+    border-radius: 4px;
+    margin: 0px 2px;
+    padding: 0px 6px 2px;
+    font-size: 16pt;
+    @include compat(user-select, none);
+    background: #f0f0f0;
+  }
+
+  &.disabled {
+    color: #ababab;
+  }
+
+  &:hover:not(.disabled) {
     background: #e9e9e9;
+    cursor: pointer;
+  }
+
+  &:active:not(.disabled) {
+    background: #d0d0d0;
     cursor: pointer;
   }
 }
@@ -134,4 +162,30 @@ h3 {
 .class-description {
   padding-left: 24px;
   margin-bottom: 12px;
+}
+
+.filter-menu-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.filter-btn-text {
+  font-size: 10pt;
+}
+
+.filter-menu {
+  position: absolute;
+  
+  /* Places it right below the button (change to bottom: 100% to pop upward) */
+  top: calc(100% + 6px); 
+  right: 0;
+  
+  /* Styling to make it look like a floating card */
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 180px;
+  z-index: 1000; /* Ensures it floats above other page content */
+  padding: 8px;
 }

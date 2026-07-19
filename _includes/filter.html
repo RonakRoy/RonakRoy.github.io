@@ -1,0 +1,18 @@
+<div class="filter-menu-wrapper">
+    <div style="display: flex; align-items: center; gap: 8px;">
+        <span class="filter-btn-text"></span>
+        <div class="button filter" data-target="filters-{{include.target}}">
+            <span class="bi bi-funnel-fill"></span>
+        </div>
+    </div>
+
+    <div id="filters-{{include.target}}" class="filter-menu hidden">
+        <div style="display: flex; align-items: center; width:100%; margin-bottom: 8px;">
+            <div class="button moreless disabled" data-target="{{ include.target }}" data-delta-priority="-1">⊖</div>
+            <div style="flex-grow: 1;text-align: center;">show fewer/more</div>
+            <div class="button moreless" data-target="{{ include.target }}" data-delta-priority="1">⊕</div>
+        </div>
+        <div class="filter-types-list">
+        </div>
+    </div>
+</div>
