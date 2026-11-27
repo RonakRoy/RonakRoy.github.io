@@ -1,3 +1,10 @@
+# Resume
+resume/contents.aux
+resume/resume.*
+!resume/resume.tex
+resume/.venv
+resume/autogen
+
 # Created with https://www.gitignore.io
 
 ### Code ###
