@@ -452,6 +452,13 @@
         - Designed precision alignment mechanism that utilized linear guide rails, leveling bolts, and spherical washers.
         - Performed hand calculations and FEA simulations to validate stiffness, strength, and precision.
         - Fabricated entire system myself in machine shop with mill and waterjet, and performed validation testing.
+      details:
+        - type: img
+          src: "/assets/images/portfolio/dynamometer.jpg"
+          caption: Fully-constructed dynamometer
+        - type: embed
+          src: "https://www.dropbox.com/scl/fi/a7zj9arf7da7yqotx579q/dynamometer_presentation.pdf?rlkey=tlc8ltziiyzj0qp2r17l7y545&st=t4ikzvfp&raw=1"
+          caption: Class final presentation
     - name: Analog Wein Bridge Oscillator
       affiliation: 18.385
       type: class
@@ -463,6 +470,13 @@
         - Modelled the saturation of the operational amplifier, which demonstrates a degenerate Hopf bifurcation.
         - Stabilized circuit with an incandescent lightbulb and I developed a differential equation to model the radiative heat transfer and temperature of the lightbulb filament
         - Used analysis and experimental characterization of the lightbulb to specify component values to create stable oscillations that accurately matched the model.
+      details:
+        - type: embed
+          src: "/assets/documents/portfolio/18385oscillator_presentation.pdf"
+          caption: Class final presentation
+        - type: embed
+          src: "/assets/documents/portfolio/18385oscillator_report.pdf"
+          caption: Class final report
     - name: Cast Iron Camelback Straightedge
       affiliation: MIT Pappalardo Lab Machine Shop
       type: class
@@ -472,6 +486,35 @@
       bullets:
         - Modeled in Solidworks and generated CAM toolpath with Autodesk HSMWorks CAM, ran toolpath on CNC mill to generate positive mold, and hand-packed two-part flask with green sand.
         - After pour, finished flat surface by milling, surface-grinding, and hand-scraping against granite reference block.
+      details:
+        - type: img
+          src: 
+            - "/assets/images/portfolio/straightedge_pattern1.jpg"
+            - "/assets/images/portfolio/straightedge_pattern2.jpg"
+            - "/assets/images/portfolio/straightedge_pattern3.jpg"
+          caption: CNC milling the pattern out of foam
+        - type: img
+          src: 
+            - "/assets/images/portfolio/straightedge_pack1.jpg"
+            - "/assets/images/portfolio/straightedge_pack2.jpg"
+          caption: Packing the flasks and cutting the runner, gates, sprue, risers, and vents
+        - type: img
+          src: 
+            - "/assets/images/portfolio/straightedge_pour1.jpg"
+            - "/assets/images/portfolio/straightedge_pour2.jpg"
+            - "/assets/images/portfolio/straightedge_pour3.jpg"
+          caption: The cast iron pour, done by Mike Tarkanian of the MIT DMSE forge and foundry, and the results
+        - type: img
+          src: 
+            - "/assets/images/portfolio/straightedge_cut1.jpg"
+            - "/assets/images/portfolio/straightedge_cut2.jpg"
+          caption: After cutting off the excess iron and sandblasting
+        - type: img
+          src: 
+            - "/assets/images/portfolio/straightedge_machine1.jpg"
+            - "/assets/images/portfolio/straightedge_machine2.jpg"
+            - "/assets/images/portfolio/straightedge_machine3.jpg"
+          caption: Results after machining and grinding down the straightedge
     - name: Dorm Room Smart Upgrades
       type: personal
       start: January 2022
@@ -479,6 +522,11 @@
       priority: 3
       bullets:
         - Connected light switches and door handle to Apple Home.
+        - Integrated servo, IR obstacle detector, and ESP32 in mechanical retrofit to preserve existing switch/handle functionality.
+      details:
+        - type: img
+          src: /assets/images/portfolio/smartroom_v2.jpg
+          caption: Updated light switch and door handle
     - name: Horizontal Throwing Arm Robot
       affiliation: 2.74
       type: class
@@ -488,6 +536,16 @@
       bullets:
         - Laid out assembly design architecture and designed many components of 3-DOF robot arm with one spring-loaded joint.
         - Threw projectiles at up to 5 m/s.
+      details:
+        - type: img
+          src: "/assets/images/portfolio/274throw.gif"
+          caption: Throw demonstration
+        - type: img
+          src: "/assets/images/portfolio/274robot.jpg"
+          caption: Our completed robot
+        - type: embed
+          src: "/assets/documents/portfolio/274poster.pdf"
+          caption: Class final poster
     - name: Autonomous Excavation Robot
       affiliation: 2.12
       type: class
@@ -500,6 +558,13 @@
         - Wrote low-level feedback control nodes in ROS
         - Wrote April Tag-based localization system
         - Wrote trajectory planner and execution system
+      details:
+        - type: img
+          src: "/assets/images/portfolio/212robot.jpg"
+          caption: Completed robot
+        - type: youtube
+          src: 8z8tDzLB1BE
+          caption: Our robot autonomously completing the scooping, navigating, and depositing challenge for the term project competition
     - name: Stirling Engine
       affiliation: MIT Pappalardo Lab Machine Shop
       type: class
@@ -510,6 +575,16 @@
         - Modeled desktop-sized Stirling engine in Solidworks, containing over a dozen parts.
         - Fabricated with CNC and manual machining on the mill and lathe.
         - Validated precision of machning by operating with small burner, achieving speeds of 300 RPM.
+      details:
+        - type: youtube
+          src: HANYgRUVjfo
+          caption: My engine running powered by a little alcohol burner
+        - type: img
+          src: "/assets/images/portfolio/stirlingengine.jpg"
+          caption: My completed Stirling engine
+        - type: img
+          src: "/assets/images/portfolio/stirlingengine-animation.gif"
+          caption: Slow-motion CAD animation
     - name: Egg-Flipping Spatula Controller
       affiliation: 6.832
       type: class
@@ -519,6 +594,13 @@
       bullets:
         - Developed a trajectory optimization-based controller to flip an egg upside down for making over-easy fried eggs.
         - Derived and implemented custom constraints to encode contact dynamics.
+      details:
+        - type: youtube
+          src: 4BP3Jfegqkg
+          caption: Video presentation summarizing my project's motivation, problem formulation, and solution techniques.
+        - type: embed
+          src: "/assets/documents/portfolio/6832report.pdf"
+          caption: Class final report
     - name: Solar Car Suspension Design
       affiliation: MIT Solar Electric Vehicle Team
       type: engineering team
@@ -529,6 +611,16 @@
         - Lead of Suspension Design team for 2024 vehicle; held design reviews and gave DR feedback for other subsystems.
         - Derived hand calculations and wrote MATLAB analysis tools for designing double A-arm front suspension geometry.
         - Modeled trailing-arm suspension design in Solidworks and validated strength to regulations with FEA simulations.
+      details:
+        - type: embed
+          src: "/assets/documents/portfolio/geminifrontsus_planargeo.pdf"
+          caption: Planar hand calculations deriving the motion of the critical points in the system (the corners of the wheel) and the angle deviation of the wheel as a function of the angle deviation of the lower A-arm.
+        - type: img
+          src: "/assets/images/portfolio/geminifrontsus_blob.gif"
+          caption: Output of bounding volume script in MATLAB that simulates the up/down motion of the suspension as well as the turning of the upright during steering, ultimately yielding the entire volume that is swept by the wheel during the normal motion of the car
+        - type: embed
+          src: "/assets/documents/portfolio/geminibacksus_analysis.pdf"
+          caption: Design review presentation highlighting the set-up and results of the FEA analysis of the design
     - name: Moisture Sensor-Based Automated Plant-Watering Experimental Setup
       affiliation: 2.671
       type: class
@@ -537,6 +629,16 @@
       priority: 3
       bullets:
         - Constructed experimental setup that constantly monitors soil moisture level and pumps water to maintain it.
+      details:
+        - type: img
+          src: "/assets/images/portfolio/2671setup.jpg"
+          caption: The experimental setup I constructed and programmed to maintain the soil moisture levels
+        - type: embed
+          src: "/assets/documents/portfolio/2671poster.pdf"
+          caption: Class final poster
+        - type: embed
+          src: "/assets/documents/portfolio/2671paper.pdf"
+          caption: Class final paper
     - name: Sophomore Capstone Competition Robot
       affiliation: 2.007
       type: class
@@ -547,6 +649,16 @@
         - Designed robot that was able to extend to twice its height to lift 8kg, push game elements, and ride down (or cut) a zipline.
         - Wrote dead-reckoned autonomous routine.
         - Built entire robot using hand tools in my dorm room due to pandemic restrictions.
+      details:
+        - type: img
+          src: "/assets/images/portfolio/2007robot.jpg"
+          caption: My completed robot
+        - type: youtube
+          src: gldhN8f1A1o
+          caption: Demonstration of my robot completing various elements of the challenge
+        - type: embed
+          src: "/assets/documents/portfolio/2007design.pdf"
+          caption: Final design review presentation
     - name: Solar Car Rear Suspension Machining
       affiliation: MIT Solar Electric Vehicle Team
       type: engineering team
@@ -556,7 +668,20 @@
       bullets:
         - Made 3-axis CNC toolpaths for shock mounts using Autodesk HSMWorks
         - Prepped stock by facing an drilling with manual milling
-        - Executed and monitored toolpath
+        - Executed and monitored toolpaths on Prototrak 3-axis CNC mill
+      details: 
+        - type: img
+          src: "/assets/images/portfolio/nimbusbacksus_cad.jpg"
+          caption: CAD model of the back suspension of Nimbus, MIT SEVT's 2020 vehicle, with the wheels and hub motor hidden
+        - type: img
+          src:
+            - "/assets/images/portfolio/nimbusbacksus_tp1.png"
+            - "/assets/images/portfolio/nimbusbacksus_tp2.png"
+            - "/assets/images/portfolio/nimbusbacksus_tp3.png"
+          caption: "Machining process in three main steps: adaptive clearing with a ¼” flat endmill, 2D contour with a ⅛” flat endmill, and  pocket/3D contour with a ⅛” ball endmill"
+        - type: img
+          src: "/assets/images/portfolio/nimbusbacksus.jpg"
+          caption: (left-to-right) My practice run, a mount post-roughing pass, and a finished mount; the latter two parts made it to the final car
     - name: Brushless DC Motor
       affiliation: 6.a01
       type: class
@@ -568,6 +693,20 @@
         - Wound stator coils around screws with a drill
         - Designed laser-cut electronics panel for microcontroller and dual H-bridge
         - Wrote microcontroller code to run basic electronic speed control
+      details:
+        - type: youtube
+          src: "oh-Ceun_8Hg"
+          caption: Demonstration of my completed motor running
+        - type: img
+          src: "/assets/images/portfolio/motor_exploded.jpg"
+          caption: Exploded view of the motor's CAD, showing the rotor, stator, electronics panel, and base case
+        - type: img
+          src: "/assets/images/portfolio/motor.jpg"
+          caption: The outrunner stator, with coils on the inside of the motor, allowing more torque on the permanent-magnet rotor
+        - type: img
+          src: "/assets/images/portfolio/motor_electronics.jpg"
+          caption: The electronics panel of the motor, containing a Teensy, micro-USB power breakout board, and dual H-drive PCBs slotted into a custom-designed, laser-cut acrylic panel that allowed the electrical connections to be made via wire-wraps on the underside of the board
+
     - name: Sun-Tracking Solar Panel
       type: class
       start: May 2018
@@ -576,15 +715,32 @@
       bullets:
         - Designed and 3D printed the gearing and rotating platforms to give the panel 2 degrees of rotational freedom.
         - Wrote low-level code on an Arduino to translate from serial inputs to servo commands.
-        - wrote an OpenCV app in Java that located the sun in a webcam view and issued servo commands to drive the panel to point towards the sun.
+        - Wrote an OpenCV app in Java that located the sun in a webcam view and issued servo commands to drive the panel to point towards the sun.
+      details:
+        - type: img
+          src: "/assets/images/portfolio/solar_real.jpg"
+          caption: Completed system
+        - type: img
+          src: 
+            - "/assets/images/portfolio/solar.jpg"
+            - "/assets/images/portfolio/solar_side.jpg"
+            - "/assets/images/portfolio/solar_top.jpg"
+          caption: CAD renderings of the mechanical design
+        - type: img
+          src: "/assets/images/portfolio/solar_block.png"
+          caption: High-level block diagram of the system
     - name: Smartphone-Controlled Portable Phoropter
       type: personal
       start: August 2017
       end: May 2018
       priority: 2
       bullets:
-      - Invented a patent-pending, low-cost, and portable device used to determine eyeglass prescriptions by incorporating a variable focal length liquid lens, Arduino, iPhone, projective lens array, and 3D-printed housing.
+      - Invented a low-cost, portable device used to determine eyeglass prescriptions by incorporating a variable focal length liquid lens, Arduino, iPhone, projective lens array, and 3D-printed housing.
       - Won the Best in Category Award at the 2018 Intel ISEF and Finalist Award at the 2019 Regeneron Science Talent Search.
+      details:
+        - type: youtube
+          src: q3kSW633bsk
+          caption: Veritasium video covering my project and two others from STS 2018.
 - name: skills
   sets:
     - name: Mechanical Design

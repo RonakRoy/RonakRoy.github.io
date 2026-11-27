@@ -98,7 +98,8 @@
             {% for section in site.data.cv %}{% if section.name == "projects" %}
                 {% for project in section.projects %}
                     <div class="item {% if project.priority != 1 %} hidden {% endif %}" data-priority="{{project.priority}}" data-type="{{project.type | replace: ' ','-'}}">
-                        <div style="display:flex; margin-top:8px;">
+                        <div style="display:flex; margin-top:8px;" {% if project.details %} class="button" data-target="details-{{project.name | remove: ' '}}" {% endif %}>
+                             {% if project.details %} {% include showhide.html %} {% endif %}
                             <div style="flex-grow:2"><b>{{ project.name }}</b>{% if project.affiliation %} | {{project.affiliation}}{% endif %}</div>
                             <div style="flex-shrink:0"><i>{{ project.start }}—{% if project.end %}{{ project.end }}{% else %}Present{% endif %}</i></div>
                         </div>
@@ -107,6 +108,26 @@
                                 <li>{{ bullet }}</li>
                             {% endfor %}
                         </ul>
+                        <div class="hidden project-details" id="details-{{project.name | remove: ' '}}">
+                            {% for detail in project.details %}
+                                <div class="carousel">
+                                    <div class="spacer" aria-hidden="true"></div>
+                                    {% for src in detail.src %}
+                                        {% if detail.type == "img" %}
+                                            <img src="{{src}}" />
+                                        {% elsif detail.type == "embed" %}
+                                            <iframe style="height: 400px" src="{{src}}"> </iframe>
+                                        {% elsif detail.type == "youtube" %}
+                                            <iframe class="video" src="https://www.youtube.com/embed/{{ src }}" title="Embedded Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                        {% endif %}
+                                    {% endfor %}
+                                    <div class="spacer" aria-hidden="true"></div>
+                                </div>
+                                {% if detail.caption %}
+                                <div class="caption">{{ detail.caption }}</div>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
                     </div>
                 {% endfor %}
             {% endif %}{% endfor %}

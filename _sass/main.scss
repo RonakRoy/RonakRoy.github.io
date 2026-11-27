@@ -20,6 +20,15 @@ body {
   background: #ffffff;
 }
 
+img, iframe {
+  max-width: 600px;
+  width: 90%;
+
+  &.video {
+    aspect-ratio: 16/9;
+  }
+}
+
 .byline {
   margin: -12px 0px 0px;
   text-align: center;
@@ -188,4 +197,30 @@ h3 {
   min-width: 180px;
   z-index: 1000; /* Ensures it floats above other page content */
   padding: 8px;
+}
+
+.project-details {
+  text-align: center;
+  padding: 8px 0px 0px;
+
+  .carousel {
+    max-width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    overflow: auto;
+    gap: 24px;
+
+    .spacer {
+      // Subtract $gap so the spacer + gap equals the exact centering offset
+      $offset: unquote("max(#{(100% - 90%) / 2} - #{24px}, 50% - #{600px / 2} - #{24px})");
+      
+      flex: 0 0 $offset;
+      pointer-events: none;
+    }
+  }
+}
+
+.caption {
+  margin: 2px 0px 12px;
 }
