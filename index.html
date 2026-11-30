@@ -117,10 +117,12 @@
                                     {% for src in detail.src %}
                                         {% if detail.type == "img" %}
                                             <img src="{{src}}" />
-                                        {% elsif detail.type == "embed" %}
-                                            <iframe style="height: 400px" src="{{src}}"> </iframe>
+                                        {% elsif detail.type == "pdf" %}
+                                            <iframe style="height: 400px" src="pdfjs-6/web/viewer.html?file={{src}}"> </iframe>
                                         {% elsif detail.type == "youtube" %}
                                             <iframe class="video" src="https://www.youtube.com/embed/{{ src }}" title="Embedded Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                        {% else %}
+                                            <iframe style="height: 400px" src="{{src}}"> </iframe>
                                         {% endif %}
                                     {% endfor %}
                                     <div class="spacer" aria-hidden="true"></div>

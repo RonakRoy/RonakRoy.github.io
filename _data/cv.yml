@@ -456,9 +456,9 @@
         - type: img
           src: "/assets/images/portfolio/dynamometer.jpg"
           caption: Fully-constructed dynamometer
-        - type: embed
-          src: "https://www.dropbox.com/scl/fi/a7zj9arf7da7yqotx579q/dynamometer_presentation.pdf?rlkey=tlc8ltziiyzj0qp2r17l7y545&st=t4ikzvfp&raw=1"
-          caption: Class final presentation
+        - type: pdf
+          src: "/assets/documents/portfolio/dynamometer_paper.pdf"
+          caption: Design report (excerpt from my thesis)
     - name: Analog Wein Bridge Oscillator
       affiliation: 18.385
       type: class
@@ -471,10 +471,10 @@
         - Stabilized circuit with an incandescent lightbulb and I developed a differential equation to model the radiative heat transfer and temperature of the lightbulb filament
         - Used analysis and experimental characterization of the lightbulb to specify component values to create stable oscillations that accurately matched the model.
       details:
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/18385oscillator_presentation.pdf"
           caption: Class final presentation
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/18385oscillator_report.pdf"
           caption: Class final report
     - name: Cast Iron Camelback Straightedge
@@ -543,7 +543,7 @@
         - type: img
           src: "/assets/images/portfolio/274robot.jpg"
           caption: Our completed robot
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/274poster.pdf"
           caption: Class final poster
     - name: Autonomous Excavation Robot
@@ -598,7 +598,7 @@
         - type: youtube
           src: 4BP3Jfegqkg
           caption: Video presentation summarizing my project's motivation, problem formulation, and solution techniques.
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/6832report.pdf"
           caption: Class final report
     - name: Solar Car Suspension Design
@@ -612,13 +612,13 @@
         - Derived hand calculations and wrote MATLAB analysis tools for designing double A-arm front suspension geometry.
         - Modeled trailing-arm suspension design in Solidworks and validated strength to regulations with FEA simulations.
       details:
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/geminifrontsus_planargeo.pdf"
           caption: Planar hand calculations deriving the motion of the critical points in the system (the corners of the wheel) and the angle deviation of the wheel as a function of the angle deviation of the lower A-arm.
         - type: img
           src: "/assets/images/portfolio/geminifrontsus_blob.gif"
           caption: Output of bounding volume script in MATLAB that simulates the up/down motion of the suspension as well as the turning of the upright during steering, ultimately yielding the entire volume that is swept by the wheel during the normal motion of the car
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/geminibacksus_analysis.pdf"
           caption: Design review presentation highlighting the set-up and results of the FEA analysis of the design
     - name: Moisture Sensor-Based Automated Plant-Watering Experimental Setup
@@ -633,10 +633,10 @@
         - type: img
           src: "/assets/images/portfolio/2671setup.jpg"
           caption: The experimental setup I constructed and programmed to maintain the soil moisture levels
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/2671poster.pdf"
           caption: Class final poster
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/2671paper.pdf"
           caption: Class final paper
     - name: Sophomore Capstone Competition Robot
@@ -656,7 +656,7 @@
         - type: youtube
           src: gldhN8f1A1o
           caption: Demonstration of my robot completing various elements of the challenge
-        - type: embed
+        - type: pdf
           src: "/assets/documents/portfolio/2007design.pdf"
           caption: Final design review presentation
     - name: Solar Car Rear Suspension Machining
