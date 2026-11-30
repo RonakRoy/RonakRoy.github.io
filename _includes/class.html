@@ -1,0 +1,7 @@
+<div id="class-{{include.class.number | remove: '.'}}" class="hidden class-description">
+    <b>{{include.class.number}} {{include.class.name}}</b>
+    <br>
+    <u>{{include.class.dept}}</u> • {{include.class.type}} • <i>{{include.class.units | default: 12}} units</i>
+    <br>
+    {{include.class.description}}
+</div>

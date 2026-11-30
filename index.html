@@ -1,0 +1,288 @@
+---
+---
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+
+    <title>Ronak Roy</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+  </head>
+  <body>
+    <div class="content">
+        <h1>Ronak Roy</h1>
+        <div class="byline"><a href="mailto:me@ronakroy.com">me@ronakroy.com</a> • <a href="https://linkedin.com/in/ronak-roy">linkedin.com/in/ronak-roy</a> • <span class="bi bi-download"></span> <a href="assets/documents/ResumeRonakRoy.pdf">resume</a></div>
+        
+        <div style="text-align: justify">Mechanical engineer with focus in electromagnetic actuation and sensing; experience in machine design, first-order structural/<wbr>electromagnetic/<wbr>thermal analysis, and instrumentation/<wbr>test development. Currently a Research Engineer working on Robotics Hardware at Meta. Previously conducted Master's research in Mechanical Engineering under Prof. Sangbae Kim in the Biomimetic Robotics Lab.</div>
+       
+        <h2>Education</h2>
+        <hr>
+        {% for section in site.data.cv %}
+            {% if section.name == "education" %}
+                {% for school in section.schools %}
+                    <div style="display:flex">
+                        <div style="flex-grow:2"><b>{{ school.name }}</b></div>
+                        <div style="flex-shrink:0">{{ school.location }}</div>
+                    </div>
+                    {% for degree in school.degrees %}
+                        <div class="button" style="display:flex" data-target="terms-{{degree.title | remove: ' '}}">
+                            {% include showhide.html %}
+                            <div style="flex-grow:2"><u>{{ degree.title }}</u> {{ degree.byline }}</div>
+                            <div style="flex-shrink:0"><i>{{ degree.end }}</i></div>
+                        </div>
+                        <div class="hidden" id="terms-{{degree.title | remove: ' '}}">
+                            {% for term in degree.terms %}
+                            <div style="display:flex;align-items: center;margin: 8px 0px;">
+                                <div style="flex-shrink:0; width: 80px;">{{ term.term }}</div>
+                                <div style="display:flex; flex-wrap:wrap;">
+                                    {% for class in term.classes %}
+                                        <div class="button" data-target="class-{{class.number | remove: '.'}}" style="display:flex; margin:0px 12px; padding-right:4px;">
+                                            <div class="info"><span>&#8505;</span></div> {{class.number}} {{class.name}}
+                                        </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% for class in term.classes %}
+                            {% include class.html class=class %}
+                            {% endfor %}
+                        {%endfor%}
+                        </div>
+                    {% endfor %}
+                    <i>Coursework Focus:</i> {{ school.focuses | join:", " }}
+                {% endfor %}
+            {% endif %}
+        {% endfor %}
+
+        <div id="experience" class="section" data-priority="1">
+            <div style="display:flex; align-items: center;">
+                <div style="flex-grow:1;"><h2>Experience</h2></div>
+                {% include filter.html target="experience" %}
+            </div>
+            <hr>
+            
+            {% for section in site.data.cv %}{% if section.name == "experience" %}
+                {% for place in section.places %}
+                    <div class="item {% if place.priority != 1 %} hidden {% endif %}" data-priority="{{place.priority}}" data-type="{{place.type | replace: ' ','-'}}">
+                        <div style="display:flex; margin-top:8px;">
+                            <div style="flex-grow:2"><b>{{ place.name }}</b></div>
+                            <div style="flex-shrink:0">{{ place.location }}</div>
+                        </div>
+                        <div style="display:flex">
+                            <div style="flex-grow:2"><u>{{ place.title }}{% if place.byline %}:{% endif %}</u> {{ place.byline }}</div>
+                            <div style="flex-shrink:0"><i>{{ place.start }}—{% if place.end %}{{ place.end }}{% else %}Present{% endif %}</i></div>
+                        </div>
+                        <ul>
+                            {% for bullet in place.bullets %}
+                                <li>{{ bullet }}</li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                {% endfor %}
+            {% endif %}{% endfor %}
+        </div>
+
+        <div id="projects" class="section" data-priority="1">
+            <div style="display:flex; align-items: center;">
+                <div style="flex-grow:1;"><h2>Projects</h2></div>
+                {% include filter.html target="projects" %}
+            </div>
+            <hr>
+
+            {% for section in site.data.cv %}{% if section.name == "projects" %}
+                {% for project in section.projects %}
+                    <div class="item {% if project.priority != 1 %} hidden {% endif %}" data-priority="{{project.priority}}" data-type="{{project.type | replace: ' ','-'}}">
+                        <div style="display:flex; margin-top:8px;" {% if project.details %} class="button" data-target="details-{{project.name | remove: ' '}}" {% endif %}>
+                             {% if project.details %} {% include showhide.html %} {% endif %}
+                            <div style="flex-grow:2"><b>{{ project.name }}</b>{% if project.affiliation %} | {{project.affiliation}}{% endif %}</div>
+                            <div style="flex-shrink:0"><i>{{ project.start }}—{% if project.end %}{{ project.end }}{% else %}Present{% endif %}</i></div>
+                        </div>
+                        <ul>
+                            {% for bullet in project.bullets %}
+                                <li>{{ bullet }}</li>
+                            {% endfor %}
+                        </ul>
+                        <div class="hidden project-details" id="details-{{project.name | remove: ' '}}">
+                            {% for detail in project.details %}
+                                <div class="carousel">
+                                    <div class="spacer" aria-hidden="true"></div>
+                                    {% for src in detail.src %}
+                                        {% if detail.type == "img" %}
+                                            <img src="{{src}}" />
+                                        {% elsif detail.type == "embed" %}
+                                            <iframe style="height: 400px" src="{{src}}"> </iframe>
+                                        {% elsif detail.type == "youtube" %}
+                                            <iframe class="video" src="https://www.youtube.com/embed/{{ src }}" title="Embedded Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                        {% endif %}
+                                    {% endfor %}
+                                    <div class="spacer" aria-hidden="true"></div>
+                                </div>
+                                {% if detail.caption %}
+                                <div class="caption">{{ detail.caption }}</div>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                    </div>
+                {% endfor %}
+            {% endif %}{% endfor %}
+        </div>
+
+        <h2>Skills</h2>
+        <hr>
+        {% for section in site.data.cv %}{% if section.name == "skills" %}
+            {% for skillset in section.sets %}
+            <div style="margin-top: 8px">
+                <b>{{ skillset.name }}:</b> {{ skillset.skills | join:", " }}
+            </div>
+            {% endfor %}
+        {% endif %}{% endfor %}
+         <!-- | join:", " }} -->
+
+    </div>
+
+    <script>
+        const maxPri = new Map();
+
+        function updateItemDisplay(section_id) {
+            section = document.querySelector("#"+section_id);
+
+            var filterBtnText = "<i>";
+
+            var none_checked = true;
+            var all_checked = true;
+            section.querySelectorAll("input").forEach(input => {
+                if (input.checked) {
+                    if (none_checked) filterBtnText += "showing only ";
+                    else filterBtnText += ", ";
+                    none_checked = false;
+                    filterBtnText += input.getAttribute('data-type').replace("-"," ");
+                }
+                else all_checked = false;
+            });
+            if (all_checked) filterBtnText = "<i>";
+
+            var hidden = 0;
+            section.querySelectorAll(".item").forEach(item => {
+                if (
+                    Number(item.getAttribute("data-priority")) <= Number(section.getAttribute("data-priority"))
+                    &&
+                    (none_checked || document.querySelector('#filter-' + section_id + '-' + item.getAttribute('data-type').replace(" ","-")).checked)
+                ) {
+                    item.classList.remove("hidden");
+                }
+                else {
+                    item.classList.add("hidden");
+                    hidden += 1;
+                }
+            });
+            if (hidden > 0) {
+                if (!none_checked && !all_checked) filterBtnText += " • ";
+                filterBtnText += + hidden + " hidden";
+            }
+            filterBtnText += "</i>";
+
+            section.querySelector(".filter-btn-text").innerHTML = filterBtnText;
+        }
+
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {
+            console.log(input.getAttribute("data-target"));
+
+        });
+
+        const buttons = document.querySelectorAll('.button');
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                if (button.hasAttribute('data-target')) {
+                    const targetId = button.getAttribute('data-target');
+                    const targetDiv = document.getElementById(targetId);
+
+                    if (targetDiv.classList.contains("class-description")) {
+                        document.querySelectorAll('.class-description').forEach(classDescription => {
+                            if (classDescription.id != targetId) classDescription.classList.add('hidden');
+                        });
+                        targetDiv.classList.toggle('hidden');
+                    }
+
+                    if (targetDiv.classList.contains("section")) {
+                        const sectionMaxPri = maxPri.get(targetDiv.id);
+                        targetDiv.setAttribute('data-priority', Math.min(Math.max(1,Number(targetDiv.getAttribute('data-priority')) + Number(button.getAttribute('data-delta-priority'))),sectionMaxPri));
+
+                        updateItemDisplay(targetDiv.id);
+
+                        targetDiv.querySelector('div').querySelectorAll('.moreless').forEach(item => {
+                            const delta = Number(item.getAttribute('data-delta-priority'));
+                            const pri = Number(targetDiv.getAttribute("data-priority"));
+
+                            if (delta < 0) {
+                                if (pri == 1) item.classList.add("disabled");
+                                else item.classList.remove("disabled");
+                            }
+                            if (delta > 0) {
+                                if (pri == sectionMaxPri) item.classList.add("disabled");
+                                else item.classList.remove("disabled");
+                            }
+                        });
+                    }
+
+                    if (targetDiv.classList.contains("filter-menu")) {
+                        targetDiv.classList.toggle('hidden');
+                    }
+                    
+                    const showHide = button.querySelectorAll('.showhide');
+                    if (showHide[0]) {
+                        showHide[0].querySelectorAll('span').forEach(span => {
+                            span.classList.toggle('hidden');
+                        });
+                        targetDiv.classList.toggle('hidden');
+                    }
+                }
+            });
+        });
+
+        $("body").ready(function() {
+            document.querySelectorAll(".section").forEach(section => {
+                if (section.hasAttribute("data-priority")) {
+                    maxPri.set(section.id, 1);
+                    
+                    section.querySelectorAll(".item").forEach(item => {
+                        maxPri.set(section.id, Math.max(maxPri.get(section.id), Number(item.getAttribute("data-priority"))));
+                    });
+                }
+
+                var types = new Set();
+                section.querySelectorAll(".item").forEach(item => {
+                    if (item.hasAttribute("data-type")) types.add(item.getAttribute("data-type"));
+                })
+
+                if (types.size != 0) {
+                    const filterMenuTypesList = section.querySelector(".filter-menu").querySelector(".filter-types-list");
+                    for (const type of types) {
+                        const input = document.createElement('input');
+                        input.id = "filter-" + section.id + "-" + type;
+                        input.type = "checkbox";
+                        input.checked = false;
+                        input.dataset.target = section.id;
+                        input.dataset.type = type;
+                        filterMenuTypesList.append(input);
+                        filterMenuTypesList.insertAdjacentHTML('beforeend', type.replace("-"," ")+'<br>');
+                        input.addEventListener('click', () => {
+                            updateItemDisplay(input.getAttribute("data-target"));
+                        });
+                    }
+
+                    updateItemDisplay(section.id);
+                }
+            });
+        });
+    </script>
+  </body>
+</html>
